@@ -10,5 +10,5 @@ Hey guys, I made this portfolio website recently to showcase a handful of coding
 #### Source:
 
 ### Details
-Author: Arbaaz patwari
+Author: Arbaaz patwari  
 Published: 10 Aug 2023
