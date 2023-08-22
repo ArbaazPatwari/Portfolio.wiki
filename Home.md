@@ -1,3 +1,3 @@
 Welcome to the Portfolio wiki!
 
-Here's a link to the website: https://github.com/ArbaazPatwari/Portfolio
+Here's a link to the website: https://github.com/ArbaazPatwari/Portfolio/
